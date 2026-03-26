@@ -1,0 +1,6 @@
+robotframework
+robotframework-seleniumlibrary
+selenium==4.19.0
+webdriver-manager==4.0.1
+tcms-api==15.0
+python-dotenv==1.0.0
